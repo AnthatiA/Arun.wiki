@@ -1,1 +1,1 @@
-![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment4/Documentation/Capture.PNG)
+![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment4/Documentation/Capture2.PNG)![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment4/Documentation/Capture.PNG)
