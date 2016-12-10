@@ -1,1 +1,1 @@
-![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment8/Documentation/Screenshots/6.png)![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment8/Documentation/Screenshots/Wire1.PNG)
+![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment8/Documentation/Screenshots/5.png)![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment8/Documentation/Screenshots/6.png)![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment8/Documentation/Screenshots/Wire1.PNG)
