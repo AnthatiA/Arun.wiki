@@ -1,0 +1,1 @@
+![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment8/Documentation/Screenshots/Wire1.PNG)
