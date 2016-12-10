@@ -1,1 +1,1 @@
-![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment7/documentation/registeryslowweb.png)
+![](https://github.com/AnthatiA/Arun/blob/master/lab%20assignment1/Documentation/Lab_Assignment-1.docx)
